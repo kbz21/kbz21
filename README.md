@@ -1,7 +1,7 @@
 
 # 👋 Hi, I'm Kibrom Zewdu
 
-### Computer Science Student · Full-Stack Developer · PKI & Cybersecurity · AI
+### Computer Science Student · Full-Stack Developer · PKI  · AI
 
 I'm a Computer Science student currently in my **4th and final year** @ Hawassa University.
 I'm interested in building practical software, understanding how systems
